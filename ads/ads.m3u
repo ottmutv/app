@@ -1,6 +1,6 @@
 #EXTM3U
 
-#EXTINF:-1 tvg-name="MUTV" group-title="MUTV" tvg-logo="https://raw.githubusercontent.com/ottmutv/app/refs/heads/main/icon/TERIMAKASIH.png",SAWERIA
+#EXTINF:-1 tvg-name="MUTV" group-title="MUTV" tvg-logo="https://raw.githubusercontent.com/ottmutv/app/refs/heads/main/icon/TERIMAKASIH.png",LINK SAWERIA
 https://saweria.co/mutv01
 
 #EXTINF:-1 tvg-name="MUTV" group-title="MUTV" tvg-logo="https://raw.githubusercontent.com/ottmutv/app/refs/heads/main/icon/MUTV.png",APK MUTV V1.2
