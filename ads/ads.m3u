@@ -1,5 +1,8 @@
 #EXTM3U
 
+#EXTINF:-1 tvg-name="MUTV" group-title="MUTV" tvg-logo="https://raw.githubusercontent.com/ottmutv/app/refs/heads/main/icon/TERIMAKASIH.png",SAWERIA
+https://saweria.co/mutv01
+
 #EXTINF:-1 tvg-name="MUTV" group-title="MUTV" tvg-logo="https://raw.githubusercontent.com/ottmutv/app/refs/heads/main/icon/MUTV.png",APK MUTV V1.2
 https://sfile.co/kge67qgtjJB
 
@@ -14,6 +17,3 @@ https://instagram.com/mutv001
 
 #EXTINF:-1 tvg-name="MUTV" group-title="MUTV" tvg-logo="https://raw.githubusercontent.com/ottmutv/app/refs/heads/main/icon/TELEGRAM.png",TELEGRAM
 https://t.me/mutv01
-
-#EXTINF:-1 tvg-name="MUTV" group-title="MUTV" tvg-logo="https://raw.githubusercontent.com/ottmutv/app/refs/heads/main/icon/TERIMAKASIH.png",🙏🏻
-https://saweria.co/mutv01
